@@ -20,5 +20,5 @@ Each workload is executed 3 times on a fresh copy of the seeded dataset (`seed=4
 1. Ensure **Python 3.x** is installed on your system (no external libraries are required).
 2. Download `workload_test.py` or clone this repository:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/rahulbudania/computing-systems-mission3-workload
    cd computing-systems-mission3-workload
